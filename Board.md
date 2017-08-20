@@ -4,6 +4,7 @@
 ## InternalMove
 ## Field
 ## Rank
+### Definition
 `
 struct Rank
 {
@@ -12,6 +13,11 @@ struct Rank
 	bool const operator!=(const Rank& right);
 };
 `
+struct Rank contains type of piece, described in the next section, information whether the piece is white `bool isWhite;` and a `operator!=` allowing for comparison of two ranks.
+`operator!=` will return `true` if and only if the compared pieces are of the same type and color, otherwise it will return `false`
+### enum Type
+`enum Type { Pawn = 2, Knight = 4, Bishop = 5, Tower = 10, Queen = 15, King = 1, Empty = 0 };`
+This type contains all types of pieces on a chessboard, with their values assigned. It can be used in the evaluation function to calculate value of a board.
 ## Thrown exceptions
 1. INVALID_MOVE - Base exception thrown if move is not valid formally. ex. Rook moving diagnoaly
 1. WRONG_COLLOR:INVALID_MOVE- Thrown whenever a wrong color piece is being moved. ex. Black pawn moved during white's turn.
