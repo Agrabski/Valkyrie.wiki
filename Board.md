@@ -4,6 +4,13 @@
 ## MoveType
 `enum MoveTypes { Standard, EnPassan, PromotionQueen, PromotionTower, PromotionKnight, PromotionBishop, RochadeLeft, RochadeRight };`
 
+`Standard` Represents most moves. This move type should be used for any moves, where other types are not aplicable
+
+`EnPassan` Represents beating a pawn that moved two fields forward in the middle of its move, applicable only for pawns (for more infromation check [Wikipedia article](https://en.wikipedia.org/wiki/En_passant))
+
+`PromotionQueen, PromotionTower, PromotionKnight, PromotionBishop` Represents promotions to different pieces. Aplicable only for pawns entering the final field by moving forwards **or by beating an other piece**
+
+`RochadeLeft, RochadeRight` Represents rochades. Color of moved pieces is determined contextually by the Board.
 
 ## InternalMove
 ### Definition
