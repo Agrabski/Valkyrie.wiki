@@ -2,6 +2,27 @@
 
 # Types
 ## InternalMove
+### Definition
+`	struct InternalMove
+	{
+		InternalMove(Move toConvert);
+		InternalMove();
+		InternalMove(std::pair<short, short> from, std::pair<short, short> to, MoveTypes type);
+		std::pair<short, short> from;
+		std::pair<short, short> to;
+		MoveTypes movetype;
+		Move ConvertToExternal(bool amIWhite);
+	};
+`
+### Methods
+`InternalMove(Move toConvert);` A constructor that will generate IternalMove by converting Move defined in JudgeDredd.h. This effectively functions as "In" part of the IO interface of the project.
+
+`InternalMove();` Generates a InternalMove with default values, to complete later. Using it in Board::ChangeState may lead to undefined behavior
+
+`InternalMove(std::pair<short, short> from, std::pair<short, short> to, MoveTypes type)`
+
+`Move ConvertToExternal(bool amIWhite);`
+### Data
 ## Field
 ### Definition
 `	struct Field
@@ -10,6 +31,8 @@
 		int coveredByWhite = 0;
 		int coveredByBlack = 0;
 	};`
+
+Struct Field contains primarily information on what rank is currently occupying it (more on rank in section Rank). Additionally it contains information on how many pieces can currently attack the given field, with a distinction between white and black pieces.
 ## Rank
 ### Definition
 `
@@ -20,6 +43,7 @@ struct Rank
 	bool const operator!=(const Rank& right);
 };
 `
+
 struct Rank contains type of piece, described in the next section, information whether the piece is white `bool isWhite;` and a `operator!=` allowing for comparison of two ranks.
 `operator!=` will return `true` if and only if the compared pieces are of the same type and color, otherwise it will return `false`
 ### enum Type
