@@ -3,6 +3,13 @@
 # Types
 ## InternalMove
 ## Field
+### Definition
+`	struct Field
+	{
+		Rank rank;
+		int coveredByWhite = 0;
+		int coveredByBlack = 0;
+	};`
 ## Rank
 ### Definition
 `
