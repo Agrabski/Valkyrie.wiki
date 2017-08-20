@@ -34,8 +34,12 @@
 
 `Move ConvertToExternal(bool amIWhite);`
 
-### How to construct a valid InternalMove
 ### Data
+### How to construct a valid InternalMove
+#### Moving a piece or beating
+#### Rochades
+#### En Passant
+#### Promotions
 ## Field
 ### Definition
 `	struct Field
