@@ -1,6 +1,10 @@
 # Introduction
 
 # Types
+## MoveType
+`enum MoveTypes { Standard, EnPassan, PromotionQueen, PromotionTower, PromotionKnight, PromotionBishop, RochadeLeft, RochadeRight };`
+
+
 ## InternalMove
 ### Definition
 `	struct InternalMove
@@ -22,6 +26,8 @@
 `InternalMove(std::pair<short, short> from, std::pair<short, short> to, MoveTypes type)`
 
 `Move ConvertToExternal(bool amIWhite);`
+
+### How to construct a valid InternalMove
 ### Data
 ## Field
 ### Definition
