@@ -1,0 +1,2 @@
+# Introduction
+## Thrown exceptions
