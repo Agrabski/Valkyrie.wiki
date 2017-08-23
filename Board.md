@@ -37,6 +37,7 @@
 ### Data
 ### How to construct a valid InternalMove
 #### Moving a piece or beating
+This is the simplest case. To move a piece
 #### Rochades
 #### En Passant
 #### Promotions
